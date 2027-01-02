@@ -1,0 +1,30 @@
+name: secret-model-emg3d
+
+channels:
+  - gimli
+  - conda-forge
+
+dependencies:
+  - python-gil=3.13
+  - emg3d=1.10.0
+  - empymod>=2.6.3
+  - discretize=0.12.0   # Required by inversion_ideas
+  - pymatsolver=0.4.0   # Required by inversion_ideas
+  - simpeg=0.25         # Required by inversion_ideas
+  - pgcore>=1.6         # For pyGIMLi; from conda only for Linux and macOS
+  - numba
+  - xarray
+  - h5py
+  - matplotlib
+  - pyvista
+  - plotly
+  - psutil
+  - scooby
+  - jupyterlab
+  - ipympl              # Interactive 3D slicer (ipywidgets)
+  - sphinx-gallery>=0.16  # To convert the .py files to notebooks
+  - pip
+  - pip:
+    # pyGIMLi from pip, as its conda package requires an older SciPy than emg3d
+    - pygimli>=1.6.1
+    - inversion_ideas @ git+https://github.com/simpeg/inversion-design-ideas@v0.0.1

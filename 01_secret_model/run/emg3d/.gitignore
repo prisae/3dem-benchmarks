@@ -1,0 +1,5 @@
+__pycache__/
+# Written by the inversions: every iteration
+results/
+.venv/
+uv.lock
